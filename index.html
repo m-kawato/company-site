@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スカイライン・テクノロジーズ | ソフトウェア開発</title>
+<meta name="description" content="スカイライン・テクノロジーズは、Web・モバイル・クラウド・AIの開発で事業成長を支えるソフトウェア開発会社です。">
+<style>
+:root{--navy:#0b1b3a;--blue:#2563eb;--sky:#38bdf8;--bg:#f6f9fc;--text:#1e293b;--muted:#64748b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;color:var(--text);line-height:1.8;background:#fff}
+a{color:inherit;text-decoration:none}
+.container{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:fixed;top:0;width:100%;background:rgba(11,27,58,.92);backdrop-filter:blur(8px);z-index:10}
+header .container{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{color:#fff;font-weight:700;font-size:1.1rem;letter-spacing:.04em}
+.logo span{color:var(--sky)}
+nav a{color:#cbd5e1;margin-left:24px;font-size:.9rem}
+nav a:hover{color:#fff}
+.news{background:#fff;border-bottom:1px solid #e2e8f0;padding:88px 0 20px}
+.news .container{display:flex;gap:32px;align-items:flex-start;flex-wrap:wrap}
+.news h2{font-size:1rem;margin:0;padding-top:2px;white-space:nowrap}
+.news h2 small{display:block;color:var(--blue);font-size:.65rem;letter-spacing:.2em}
+.news ul{list-style:none;flex:1;min-width:260px}
+.news li{display:flex;gap:16px;flex-wrap:wrap;padding:6px 0;font-size:.92rem;border-bottom:1px dashed #e2e8f0}
+.news li:last-child{border-bottom:0}
+.news time{color:var(--muted);white-space:nowrap}
+.news .label{font-size:.72rem;background:#e0f2fe;color:#0369a1;padding:0 10px;border-radius:999px;align-self:center}
+.news a:hover{color:var(--blue);text-decoration:underline}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,#17356b 60%,#1e5aa8 100%);color:#fff;padding:96px 0 120px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.35),transparent 70%)}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.35;margin-bottom:20px}
+.hero p{max-width:560px;color:#cbd5e1;margin-bottom:36px}
+.btn{display:inline-block;padding:14px 32px;border-radius:999px;background:var(--sky);color:var(--navy);font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+section{padding:96px 0}
+.alt{background:var(--bg)}
+h2{font-size:1.9rem;color:var(--navy);margin-bottom:8px}
+.sub{color:var(--blue);font-size:.8rem;letter-spacing:.2em;font-weight:700;margin-bottom:48px;display:block}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#fff;border-radius:14px;padding:32px 28px;box-shadow:0 2px 14px rgba(15,23,42,.07)}
+.card .icon{font-size:2rem;margin-bottom:12px}
+.card h3{color:var(--navy);margin-bottom:8px;font-size:1.1rem}
+.card p{color:var(--muted);font-size:.92rem}
+.stats{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));text-align:center}
+.stats b{display:block;font-size:2.6rem;color:var(--blue)}
+.stats span{color:var(--muted);font-size:.9rem}
+.about{display:grid;gap:48px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid #e2e8f0}
+th{width:7em;color:var(--navy)}
+.works .tag{display:inline-block;font-size:.75rem;background:#e0f2fe;color:#0369a1;padding:2px 10px;border-radius:999px;margin-bottom:10px}
+form{max-width:600px;display:grid;gap:16px}
+input,textarea{width:100%;padding:12px 14px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--sky);border-color:transparent}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:700;justify-self:start}
+footer{background:var(--navy);color:#94a3b8;text-align:center;padding:32px 0;font-size:.85rem}
+@media(max-width:640px){nav a:not(:last-child){display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="#top" class="logo">SKYLINE <span>TECHNOLOGIES</span></a>
+    <nav>
+      <a href="#services">事業内容</a>
+      <a href="#strengths">強み</a>
+      <a href="#works">実績</a>
+      <a href="#company">会社概要</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <aside class="news" aria-label="お知らせ">
+    <div class="container">
+      <h2>お知らせ<small>NEWS</small></h2>
+      <ul>
+        <li><time datetime="2026-12-15">2026.12.15</time><span class="label">お知らせ</span><a href="#contact">年末年始の営業日についてのご案内</a></li>
+        <li><time datetime="2026-12-01">2026.12.01</time><span class="label">サービス</span><a href="#services">生成AI導入支援サービスを開始しました</a></li>
+        <li><time datetime="2026-11-10">2026.11.10</time><span class="label">実績</span><a href="#works">オンライン診療アプリの導入が300院を突破しました</a></li>
+      </ul>
+    </div>
+  </aside>
+  <div class="hero">
+    <div class="container">
+      <h1>技術の力で、<br>ビジネスの地平線を広げる。</h1>
+      <p>スカイライン・テクノロジーズは、Web・モバイル・クラウド・AIの開発を通じて、お客様の事業成長を伴走支援するソフトウェア開発会社です。</p>
+      <a href="#contact" class="btn">無料相談はこちら</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <h2>事業内容</h2><span class="sub">SERVICES</span>
+      <div class="grid">
+        <div class="card"><div class="icon">🌐</div><h3>Webアプリ開発</h3><p>業務システムからSaaSまで、要件定義から運用まで一貫して開発します。</p></div>
+        <div class="card"><div class="icon">📱</div><h3>モバイルアプリ開発</h3><p>iOS / Androidのネイティブ・クロスプラットフォーム開発に対応します。</p></div>
+        <div class="card"><div class="icon">☁️</div><h3>クラウド・インフラ</h3><p>AWS / GCP / Azureの設計・移行・コスト最適化を支援します。</p></div>
+        <div class="card"><div class="icon">🤖</div><h3>AI・データ活用</h3><p>生成AIの業務組み込みやデータ分析基盤の構築を行います。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="strengths" class="alt">
+    <div class="container">
+      <h2>選ばれる理由</h2><span class="sub">STRENGTHS</span>
+      <div class="stats">
+        <div><b>150+</b><span>開発プロジェクト</span></div>
+        <div><b>98%</b><span>顧客継続率</span></div>
+        <div><b>60名</b><span>エンジニア在籍</span></div>
+        <div><b>12年</b><span>創業からの歩み</span></div>
+      </div>
+      <div class="grid" style="margin-top:48px">
+        <div class="card"><h3>少数精鋭のアジャイル開発</h3><p>2週間ごとのリリースで、変化に強いプロダクトを実現します。</p></div>
+        <div class="card"><h3>品質へのこだわり</h3><p>自動テストとコードレビューを標準化し、高品質を維持します。</p></div>
+        <div class="card"><h3>長期的なパートナーシップ</h3><p>リリース後の改善・保守まで、事業目線で伴走します。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="works">
+    <div class="container">
+      <h2>開発実績</h2><span class="sub">WORKS</span>
+      <div class="grid">
+        <div class="card"><span class="tag">物流</span><h3>配送最適化プラットフォーム</h3><p>AIによるルート最適化で配送コストを23%削減。</p></div>
+        <div class="card"><span class="tag">医療</span><h3>オンライン診療アプリ</h3><p>予約から決済まで完結。導入クリニック300院超。</p></div>
+        <div class="card"><span class="tag">小売</span><h3>ECサイト基盤刷新</h3><p>クラウド移行で表示速度2倍、売上15%向上。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="company" class="alt">
+    <div class="container about">
+      <div>
+        <h2>会社概要</h2><span class="sub">COMPANY</span>
+        <p>「テクノロジーで、誰もが未来へ踏み出せる社会へ」をミッションに掲げ、お客様の挑戦を技術で支えています。</p>
+      </div>
+      <table>
+        <tr><th>会社名</th><td>株式会社スカイライン・テクノロジーズ</td></tr>
+        <tr><th>設立</th><td>2014年4月</td></tr>
+        <tr><th>代表者</th><td>代表取締役 空野 翔</td></tr>
+        <tr><th>所在地</th><td>東京都港区芝公園1-2-3 スカイタワー15F</td></tr>
+        <tr><th>従業員数</th><td>78名</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>お問い合わせ</h2><span class="sub">CONTACT</span>
+      <form onsubmit="event.preventDefault();alert('送信ありがとうございます(デモサイトのため実際には送信されません)');this.reset()">
+        <input type="text" placeholder="お名前" required aria-label="お名前">
+        <input type="email" placeholder="メールアドレス" required aria-label="メールアドレス">
+        <textarea rows="5" placeholder="ご相談内容" required aria-label="ご相談内容"></textarea>
+        <button class="btn" type="submit">送信する</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© 2026 Skyline Technologies Inc. これは架空の会社のデモサイトです。</div>
+</footer>
+</body>
+</html>
